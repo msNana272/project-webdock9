@@ -1,11 +1,12 @@
-<section class="header section" id="header">
+<header class="header" id="header">
   <div class="header-container container">
-    <div class="logo-container">
-      <svg class="logo-container-icon" width="36" height="33">
-        <use href="/img/sprite.svg#stitch"></use>
+    <a href="/index.html" class="logo">
+      <svg class="logo-icon" width="36" height="33">
+        <use href="/img/sprite.svg#logo"></use>
       </svg>
-      <a href="/index.html" class="logo">Stitch</a>
-    </div>
+      <span>Stitch</span></a
+    >
+
     <nav class="header-nav">
       <ul class="header-nav-list">
         <li class="header-nav-item">
@@ -26,17 +27,75 @@
         <li class="header-nav-item">
           <a href="#testimonials" class="header-nav-link">Testimonials</a>
         </li>
-        <div class="header-actions">
-          <button class="header-btn-creation" type="button">
-            Start Your Creation
-          </button>
-        </div>
       </ul>
     </nav>
-    <button class="header-btn-burger" type="button">
-      <svg class="header-btn-burger-icon" width="19" height="13">
-        <use href="/img/sprite.svg#menu"></use>
-      </svg>
-    </button>
+    <div class="header-actions">
+      <a href="#contacts-form" class="header-btn-creation">
+        <span>Start Your Creation</span>
+      </a>
+
+      <button class="header-btn-burger" type="button" aria-label="Open menu">
+        <svg class="header-btn-burger-icon" width="19" height="13">
+          <use href="/img/sprite.svg#burger"></use>
+        </svg>
+      </button>
+    </div>
   </div>
-</section>
+</header>
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-menu-container">
+    <div class="mobile-menu-header">
+      <a href="/index.html" class="logo">
+        <svg class="logo-icon" width="36" height="33">
+          <use href="/img/sprite.svg#logo"></use>
+        </svg>
+        <span>Stitch</span>
+      </a>
+
+      <a href="#contacts-form" class="mobile-menu-header-btn">
+        Start Your Creation
+      </a>
+
+      <button class="mobile-menu-btn" type="button" aria-label="Close menu">
+        <svg class="mobile-menu-btn-icon" width="24" height="24">
+          <use href="/img/sprite.svg#close"></use>
+        </svg>
+      </button>
+    </div>
+
+    <div class="column">
+      <nav class="mobile-menu-nav">
+        <ul class="mobile-menu-nav-list">
+          <li class="mobile-menu-nav-item">
+            <a href="#manifesto" class="mobile-menu-nav-link">Manifesto</a>
+          </li>
+          <li class="mobile-menu-nav-item">
+            <a href="#the-process" class="mobile-menu-nav-link">The Process</a>
+          </li>
+          <li class="mobile-menu-nav-item">
+            <a href="#our-works" class="mobile-menu-nav-link">Our Works</a>
+          </li>
+          <li class="mobile-menu-nav-item">
+            <a href="#our-principles" class="mobile-menu-nav-link"
+              >Our Principles</a
+            >
+          </li>
+          <li class="mobile-menu-nav-item">
+            <a href="#materials" class="mobile-menu-nav-link">Materials</a>
+          </li>
+          <li class="mobile-menu-nav-item">
+            <a href="#testimonials" class="mobile-menu-nav-link"
+              >Testimonials</a
+            >
+          </li>
+        </ul>
+      </nav>
+
+      <div class="mobile-menu-actions">
+        <a href="#contacts-form" class="mobile-menu-btn-creation">
+          Start Your Creation
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
