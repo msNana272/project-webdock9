@@ -25,7 +25,7 @@ z-index: 199;
   opacity: 1;
   visibility: visible;
   pointer-events: auto; 
-  /* is-open */
+  /* open */
 }
 
 .mobile-menu-container {
